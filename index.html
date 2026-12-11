@@ -1,26 +1,203 @@
 <!DOCTYPE html>
-<html lang="en">
-
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="./workintech.svg" />
-    <link rel="stylesheet" href="./style.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Workintech + 🍕</title>
-  </head>
-
-  <body>
-    <div id="app">
-      <div>
-        <a href="https://github.com/Workintech/fsweb-s5-bonus-challenge-html-pizza" target="_blank">
-          <img src="./workintech.svg" class="logo" alt="Workintech logo">
-        </a>
-        <h1>Hello Coder!</h1>
-        <p class="read-the-docs">
-          Click on the Workintech logo to see the Readme of the project
-        </p>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Teknolojik lezzetin adresi: Teknolojik Yemekler">
+  <title>Pizza Push</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__inner">
+      <img class="brand brand--hero" src="./assets/iteration-1/pizza-push-banner.svg" alt="Pizza Push">
+      <div class="hero__content">
+        <div class="hero__copy">
+          <p class="hero__eyebrow">fırsatı kaçırma</p>
+          <h1>KOD ACIKTIRIR, AMA PIZZA<br>HER ZAMAN GÜNÜ KURTARIR!</h1>
+          <a class="button button--yellow" href="#menu">ACIKTIM</a>
+        </div>
+        <img class="hero__pizza" src="./assets/iteration-1/home-banner.png" alt="Özel pizza">
       </div>
     </div>
-  </body>
+  </header>
 
+  <nav class="category-nav" aria-label="Ürün kategorileri">
+    <div class="category-nav__inner">
+      <a href="#menu" data-category="ramen"><img src="./assets/iteration-2/icons/1.svg" alt="">Ramen</a>
+      <a href="#menu" data-category="pizza"><img src="./assets/iteration-2/icons/2.svg" alt="">Pizza</a>
+      <a href="#menu" data-category="burger"><img src="./assets/iteration-2/icons/3.svg" alt="">Burger</a>
+      <a href="#menu" data-category="patates"><img src="./assets/iteration-2/icons/4.svg" alt="">Patates</a>
+      <a href="#menu" data-category="taco"><img src="./assets/iteration-2/icons/taco.svg" alt="">Taco'lar</a>
+      <a href="#menu" data-category="drinks"><img src="./assets/iteration-2/icons/6.svg" alt="">İçecekler</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="promotions" aria-label="Fırsatlar">
+      <article class="promo promo--large">
+        <div class="promo__copy">
+          <h2>Lezzetus<br>Decimus Maximus</h2>
+          <p>Position: Absolute Acı Pizza</p>
+          <a class="button button--white" href="#order">SİPARİŞ VER</a>
+        </div>
+        <img src="./assets/iteration-2/cta/kart-1-2x.png" alt="">
+      </article>
+      <div class="promo-stack">
+        <article class="promo promo--dark">
+          <div class="promo__copy">
+            <h3>Hack-a-Ton<br>Burger Menü</h3>
+            <a class="button button--white" href="#order">SİPARİŞ VER</a>
+          </div>
+          <img src="./assets/iteration-2/cta/kart-2-2x.png" alt="">
+        </article>
+        <article class="promo promo--beige">
+          <div class="promo__copy">
+            <h3><span>Çoooook</span> hızlı npm gibi kurye</h3>
+            <p class="promo__subtitle">1860000 MS'den geç gelir ise ücretsizdir!</p>
+            <a class="button button--white" href="#order">SİPARİŞ VER</a>
+          </div>
+          <img src="./assets/iteration-2/cta/kart-3-2x.png" alt="">
+        </article>
+      </div>
+    </section>
+
+    <section class="menu" id="menu">
+      <p class="section-eyebrow">en çok paketlenen menüler</p>
+      <h2>Acıktıran Kodlara Doyuran Lezzetler</h2>
+      <div class="menu-tabs" aria-label="Menü filtreleri">
+        <button type="button" data-category="ramen"><img src="./assets/iteration-2/icons/1.svg" alt="">Ramen<span class="menu-tabs__marker" aria-hidden="true">= [ ]</span></button>
+        <button type="button" data-category="pizza"><img src="./assets/iteration-2/icons/2.svg" alt="">Pizza<span class="menu-tabs__marker" aria-hidden="true">= [ ]</span></button>
+        <button type="button" data-category="burger"><img src="./assets/iteration-2/icons/3.svg" alt="">Burger<span class="menu-tabs__marker" aria-hidden="true">= [ ]</span></button>
+        <button type="button" data-category="patates"><img src="./assets/iteration-2/icons/4.svg" alt="">Patates<span class="menu-tabs__marker" aria-hidden="true">= [ ]</span></button>
+        <button type="button" data-category="taco"><img src="./assets/iteration-2/icons/taco.svg" alt="">Taco'lar<span class="menu-tabs__marker" aria-hidden="true">= [ ]</span></button>
+        <button type="button" data-category="drinks"><img src="./assets/iteration-2/icons/6.svg" alt="">İçecekler<span class="menu-tabs__marker" aria-hidden="true">= [ ]</span></button>
+      </div>
+      <div class="menu-grid">
+        <article class="product-card">
+          <img src="./assets/iteration-2/pictures/food-1.png" alt="Terminal Pizza">
+          <h3><span class="product-card__terminal">Terminal</span> Pizza</h3>
+          <div class="product-card__meta"><span class="product-card__rating"><span aria-hidden="true">★</span> 4.9</span><strong>60₺</strong></div>
+        </article>
+        <article class="product-card">
+          <img src="./assets/iteration-2/pictures/food-2.png" alt="Position Absolute Acı Pizza">
+          <h3><span class="product-card__position">Position</span> Absolute Acı Pizza</h3>
+          <div class="product-card__meta"><span class="product-card__rating"><span aria-hidden="true">★</span> 4.8</span><strong>85₺</strong></div>
+        </article>
+        <article class="product-card">
+          <img src="./assets/iteration-2/pictures/food-3.png" alt="useEffect Tavuklu Burger">
+          <h3><span class="product-card__useeffect">useEffect</span> Tavuklu Burger</h3>
+          <div class="product-card__meta"><span class="product-card__rating"><span aria-hidden="true">★</span> 4.7</span><strong>75₺</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="order" id="order">
+      <img class="order__banner" src="./assets/iteration-2/pictures/form-banner.png" alt="">
+      <form class="order-form">
+        <h2>Sipariş verin:</h2>
+        <label for="name">İsim</label>
+        <input id="name" name="name" type="text" placeholder="Adınız Soyadınız">
+        <fieldset>
+          <legend>Pizza boyutu seç</legend>
+          <label><input type="radio" name="size"> Çocuk Menü</label>
+          <label><input type="radio" name="size"> Küçük</label>
+          <label><input type="radio" name="size"> Orta</label>
+          <label><input type="radio" name="size"> Büyük</label>
+          <label><input type="radio" name="size"> Jumbo</label>
+        </fieldset>
+        <label for="dough">Hamur seç</label>
+        <select id="dough" name="dough">
+          <option>İnce hamur</option>
+          <option>Kalın hamur</option>
+          <option>Peynir dolgulu</option>
+        </select>
+        <fieldset>
+          <legend>Ek malzemeler</legend>
+          <label><input type="checkbox" name="toppings"> Pepperoni</label>
+          <label><input type="checkbox" name="toppings"> Mantar</label>
+          <label><input type="checkbox" name="toppings"> Zeytin</label>
+          <label><input type="checkbox" name="toppings"> Peynir</label>
+          <label><input type="checkbox" name="toppings"> BBQ Tavuk</label>
+          <label><input type="checkbox" name="toppings"> Mısır</label>
+          <label><input type="checkbox" name="toppings"> Yeşil Zeytin</label>
+          <label><input type="checkbox" name="toppings"> Sardalya</label>
+          <label><input type="checkbox" name="toppings"> Kavurma</label>
+          <label><input type="checkbox" name="toppings"> Acı Biber</label>
+          <label><input type="checkbox" name="toppings"> Ananas</label>
+          <label><input type="checkbox" name="toppings"> Fesleğen</label>
+        </fieldset>
+        <label for="address">Adresiniz</label>
+        <input id="address" name="address" type="text" placeholder="Mahalle, Cadde / Sokak -Apt&amp;Daire No.:">
+        <label for="İlçe">İlçe</label>
+        <select id="İlçe" name="district">
+          <option value="" selected disabled></option>
+        </select>
+        <label for="İl">İl</label>
+        <select id="İl" name="province">
+          <option value="" selected disabled></option>
+        </select>
+        <button class="button button--yellow" type="button">Sipariş Ver</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <img class="brand brand--footer" src="./assets/iteration-2/footer/logo-footer.svg" alt="Pizza Push">
+        <address>
+          <p><img src="./assets/iteration-2/footer/icons/icon-1.png" alt=""> 341 Londonderry Road,<br>İstanbul Türkiye</p>
+          <p><img src="./assets/iteration-2/footer/icons/icon-2.png" alt=""> aciktim@teknolojikyemekler.com</p>
+          <p><img src="./assets/iteration-2/footer/icons/icon-3.png" alt=""> +90 216 123 45 67</p>
+        </address>
+      </div>
+      <div class="footer__menu">
+        <h2>Hot Menu</h2>
+        <a href="#menu">Terminal Pizza</a>
+        <a href="#menu">5 Kişilik Hackathlon Pizza</a>
+        <a href="#menu">useEffect Tavuklu Pizza</a>
+        <a href="#menu">Beyaz Console Frosty</a>
+        <a href="#menu">Testler Geçti Mutlu Burger</a>
+      </div>
+      <div class="instagram">
+        <h2>Instagram</h2>
+        <div class="instagram__grid">
+          <img src="./assets/iteration-2/footer/insta/li-0.png" alt="">
+          <img src="./assets/iteration-2/footer/insta/li-1.png" alt="">
+          <img src="./assets/iteration-2/footer/insta/li-2.png" alt="">
+          <img src="./assets/iteration-2/footer/insta/li-3.png" alt="">
+          <img src="./assets/iteration-2/footer/insta/li-4.png" alt="">
+          <img src="./assets/iteration-2/footer/insta/li-5.png" alt="">
+        </div>
+      </div>
+    </div>
+  </footer>
+    <script>
+      const categoryLinks = document.querySelectorAll(".category-nav__inner [data-category]");
+      const menuButtons = document.querySelectorAll(".menu-tabs [data-category]");
+
+      function activateCategory(category) {
+        categoryLinks.forEach((link) => {
+          const isActive = link.dataset.category === category;
+          link.classList.toggle("active", isActive);
+          link.setAttribute("aria-pressed", String(isActive));
+        });
+
+        menuButtons.forEach((button) => {
+          const isActive = button.dataset.category === category;
+          button.classList.toggle("active", isActive);
+          button.setAttribute("aria-pressed", String(isActive));
+        });
+      }
+
+      categoryLinks.forEach((link) => {
+        link.addEventListener("click", () => activateCategory(link.dataset.category));
+      });
+
+      menuButtons.forEach((button) => {
+        button.addEventListener("click", () => activateCategory(button.dataset.category));
+      });
+    </script>
+</body>
 </html>
